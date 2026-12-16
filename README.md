@@ -157,7 +157,7 @@ python activity_network_figure.py --trips Trips_160624.csv --places Places_16062
 
 ## How to cite
 
-Please cite the article and the software; see `CITATION.cff`. [Add the DOI of the archived version once it is available.]
+Please cite the article and the software; see `CITATION.cff`. https://doi.org/10.5281/zenodo.25295668
 
 ## References
 
