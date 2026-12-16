@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "activity-network-figure: time-scaled activity networks"
+abstract: >-
+  Python script that draws activity spaces as time-scaled activity networks:
+  graphs of places and trips laid out by travel time at one shared scale,
+  with anchors identified by degree and strength centrality, place types,
+  visit frequency and transport modes.
+version: "3.0"
+date-released: "2026-12-07"
+license: MIT
+type: software
+authors:
+  - family-names: Weitkamp
+    given-names: Gerd
+    affiliation: "Faculty of Spatial Sciences, University of Groningen"
+    orcid: "https://orcid.org/0000-0002-7367-8467"
+keywords:
+  - activity space
+  - activity network
+  - time geography
+  - mobility
+  - visualization
+  - graph theory
+# Add after the archive is made:
+# doi: 10.5281/zenodo.XXXXXXX
+# preferred-citation:  (the TESG article, once published)
